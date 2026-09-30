@@ -1,0 +1,13 @@
+algoritmo "Primeiro Programa"
+
+var
+  contador: real
+
+inicio
+  contador <- 1
+
+  para contador de 1 ate 2 faca
+    escreval("Acumulador: ", contador)
+    contador <- contador + 1
+  fimpara
+fimalgoritmo
