@@ -1,0 +1,24 @@
+algoritmo "Escolha simples"
+
+var
+   opcao: inteiro
+
+inicio
+   escreval("Escolha uma opcao:")
+   escreval("1 - Ola!")
+   escreval("2 - Bom dia!")
+   escreval("3 - Ate mais!")
+   leia(opcao)
+
+   escolha opcao
+      caso 1
+         escreval("Ola! Tudo bem?")
+      caso 2
+         escreval("Bom dia! Tenha um otimo dia!")
+      caso 3
+         escreval("Ate mais! Volte sempre!")
+      outrocaso
+         escreval("Opcao invalida!")
+   fimescolha
+
+fimalgoritmo
